@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DEMO: remove the noindex meta tag below when this site goes live -->
+<meta name="robots" content="noindex">
+<title>Bizzy B's Upholstery | Marine &amp; Furniture Upholstery — Pinellas Park, FL</title>
+<meta name="description" content="Marine, auto, RV and furniture upholstery in Pinellas Park, Florida. Boat seats, bimini tops, cushions and reupholstered furniture — stitch patterns matched to the original. Call (773) 895-9450.">
+<meta name="theme-color" content="#030b14">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bizzy B's Upholstery">
+<meta property="og:title" content="Bizzy B's Upholstery | Marine &amp; Furniture Upholstery — Pinellas Park, FL">
+<meta property="og:description" content="Boat seats, bimini tops, cushions and furniture rebuilt in our Park Blvd shop. Diamond stitch patterns matched to the original.">
+<meta property="og:url" content="https://wilsoninnovations.net/bizzy-bs-upholstery/">
+<meta property="og:image" content="https://wilsoninnovations.net/bizzy-bs-upholstery/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bizzy B's Upholstery | Marine &amp; Furniture Upholstery — Pinellas Park, FL">
+<meta name="twitter:description" content="Boat seats, bimini tops, cushions and furniture rebuilt in our Park Blvd shop. Diamond stitch patterns matched to the original.">
+<meta name="twitter:image" content="https://wilsoninnovations.net/bizzy-bs-upholstery/images/og-cover.jpg">
+<link rel="canonical" href="https://wilsoninnovations.net/bizzy-bs-upholstery/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Rock+Salt&display=swap" rel="stylesheet">
+
+<script>document.documentElement.className += ' js';</script>
+
+<style>
+/* ============================ TOKENS ============================ */
+:root{
+  /* deep marine navy canvas */
+  --hull-980:#030B14;
+  --hull-950:#05101C;
+  --hull-900:#081827;
+  --hull-850:#0C2136;
+  --hull-800:#113049;
+  --hull-700:#1A4368;
+
+  /* sail white */
+  --sail:#F2F7FB;
+  --sail-dim:#AEC1D2;
+  --sail-faint:#7E93A6;
+
+  /* diamond-stitch gold */
+  --gold:#E4B54B;
+  --gold-hi:#F8DC93;
+  --gold-mid:#CE9C31;
+  --gold-deep:#8E6817;
+
+  /* marine teal (depth only, never a ground) */
+  --teal:#2E93A8;
+  --teal-deep:#125566;
+
+  --line:rgba(228,181,75,.16);
+  --line-soft:rgba(174,193,210,.14);
+  --glass:rgba(255,255,255,.045);
+  --glass-2:rgba(255,255,255,.07);
+
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --shell-x:clamp(18px,5vw,44px);
+  --maxw:1180px;
+  --r-lg:20px;
+  --r-md:14px;
+}
+
+/* ============================ BASE ============================ */
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:
+    radial-gradient(120% 78% at 50% -12%, rgba(26,67,104,.5), rgba(3,11,20,0) 62%),
+    var(--hull-980);
+  background-attachment:fixed;
+  color:var(--sail);
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px;
+  line-height:1.68;
+  font-weight:400;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{margin:0;text-wrap:balance;font-weight:800;letter-spacing:-.028em;line-height:1.08;}
+p{margin:0;}
+ul{margin:0;padding:0;list-style:none;}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px;}
+
+.shell{width:100%;max-width:var(--maxw);margin-left:auto;margin-right:auto;padding-left:var(--shell-x);padding-right:var(--shell-x);}
+.hand{font-family:'Rock Salt',cursive;font-weight:400;letter-spacing:0;}
+
+/* ============================ AURORA + GRAIN ============================ */
+.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.aurora b{position:absolute;display:block;border-radius:50%;filter:blur(88px);opacity:.72;}
+.aurora .b1{width:60vw;height:60vw;min-width:440px;min-height:440px;left:-16vw;top:-14vw;
+  background:radial-gradient(circle at 50% 50%, rgba(26,67,104,.92), rgba(26,67,104,0) 68%);
+  animation:drift1 34s var(--ease) infinite alternate;}
+.aurora .b2{width:52vw;height:52vw;min-width:380px;min-height:380px;right:-14vw;top:16vh;
+  background:radial-gradient(circle at 50% 50%, rgba(46,147,168,.62), rgba(46,147,168,0) 68%);
+  animation:drift2 42s var(--ease) infinite alternate;}
+.aurora .b3{width:46vw;height:46vw;min-width:320px;min-height:320px;left:22vw;bottom:-16vw;
+  background:radial-gradient(circle at 50% 50%, rgba(206,156,49,.34), rgba(206,156,49,0) 66%);
+  animation:drift3 38s var(--ease) infinite alternate;}
+@keyframes drift1{to{transform:translate3d(9vw,7vh,0) scale(1.14);}}
+@keyframes drift2{to{transform:translate3d(-10vw,-8vh,0) scale(1.1);}}
+@keyframes drift3{to{transform:translate3d(7vw,-9vh,0) scale(1.18);}}
+
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/></filter><rect width='180' height='180' filter='url(%23n)' opacity='.55'/></svg>");}
+
+.page{position:relative;z-index:2;}
+
+/* ============================ DIAMOND STITCH MOTIF ============================ */
+.stitchfield{
+  background-image:
+    repeating-linear-gradient(45deg,transparent 0 27px,rgba(228,181,75,.13) 27px 28px),
+    repeating-linear-gradient(-45deg,transparent 0 27px,rgba(228,181,75,.13) 27px 28px);
+}
+.stitchrule{
+  height:26px;
+  background-image:
+    repeating-linear-gradient(45deg,transparent 0 13px,rgba(228,181,75,.32) 13px 14px),
+    repeating-linear-gradient(-45deg,transparent 0 13px,rgba(228,181,75,.32) 13px 14px);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);
+}
+
+/* ============================ HEADER ============================ */
+.hdr{position:sticky;top:0;z-index:60;
+  background:linear-gradient(180deg,rgba(3,11,20,.94),rgba(3,11,20,.76));
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-soft);}
+.hdr-in{display:flex;align-items:center;gap:14px;
+  padding-top:11px;padding-bottom:11px;}
+.brand{display:flex;flex-direction:column;line-height:1;min-width:0;flex:0 1 auto;}
+.brand .b-hand{font-size:clamp(1.02rem,3.5vw,1.32rem);color:var(--gold-hi);
+  text-shadow:0 0 22px rgba(228,181,75,.34);line-height:1.24;}
+.brand .b-word{font-size:clamp(.6rem,2.1vw,.72rem);font-weight:700;letter-spacing:.3em;
+  color:var(--sail-dim);text-transform:uppercase;margin-top:3px;}
+.hdr-nav{display:none;}
+.hdr-cta{margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:44px;padding:0 15px;border-radius:999px;font-weight:700;font-size:.94rem;letter-spacing:-.01em;
+  color:#1B1405;background:linear-gradient(135deg,var(--gold-hi),var(--gold) 46%,var(--gold-mid));
+  box-shadow:0 6px 20px rgba(228,181,75,.24);transition:transform .25s var(--ease),box-shadow .25s var(--ease);}
+.hdr-cta:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(228,181,75,.34);}
+.hdr-cta svg{width:19px;height:19px;flex:0 0 auto;}
+.hdr-cta .lbl{display:none;}
+@media(min-width:601px){
+  .hdr-cta{padding:0 20px;}
+  .hdr-cta .lbl{display:inline;}
+}
+@media(min-width:960px){
+  .hdr-nav{display:flex;gap:26px;margin-left:32px;}
+  .hdr-nav a{font-size:.9rem;font-weight:600;color:var(--sail-dim);letter-spacing:-.005em;
+    transition:color .22s var(--ease);}
+  .hdr-nav a:hover{color:var(--gold-hi);}
+}
+
+/* ============================ BUTTONS ============================ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:1.02rem;
+  letter-spacing:-.012em;position:relative;overflow:hidden;
+  transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease);}
+.btn svg{width:19px;height:19px;flex:0 0 auto;}
+.btn-gold{color:#1B1405;background:linear-gradient(135deg,var(--gold-hi),var(--gold) 46%,var(--gold-mid));
+  box-shadow:0 10px 30px rgba(228,181,75,.26);}
+.btn-gold::after{content:"";position:absolute;top:0;bottom:0;width:46%;left:-60%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);
+  transform:skewX(-18deg);transition:left .62s var(--ease);}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(228,181,75,.36);}
+.btn-gold:hover::after{left:130%;}
+.btn-ghost{color:var(--sail);background:var(--glass);border:1px solid var(--line);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);}
+.btn-ghost:hover{transform:translateY(-2px);border-color:rgba(228,181,75,.42);
+  box-shadow:0 12px 30px rgba(3,11,20,.5);}
+
+/* ============================ TYPE HELPERS ============================ */
+.eyebrow{display:inline-flex;align-items:center;gap:11px;color:var(--gold);
+  font-size:clamp(.7rem,2.2vw,.82rem);line-height:1.5;}
+.eyebrow::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold));flex:0 0 auto;}
+.h2{font-size:clamp(1.82rem,4.4vw,3rem);}
+.lead{color:var(--sail-dim);font-size:clamp(1rem,1.9vw,1.1rem);line-height:1.72;max-width:62ch;}
+.gfill{background:linear-gradient(120deg,var(--gold-hi) 4%,var(--gold) 42%,var(--gold-mid) 88%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;}
+
+/* ============================ SECTION SHELLS ============================ */
+.sect{position:relative;padding-top:clamp(64px,9vw,116px);padding-bottom:clamp(64px,9vw,116px);}
+.sect-tint{background:linear-gradient(180deg,rgba(8,24,39,0),rgba(8,24,39,.62) 22%,rgba(8,24,39,.62) 78%,rgba(8,24,39,0));
+  border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);}
+.sect-head{max-width:66ch;}
+.sect-head .h2{margin-top:16px;}
+.sect-head .lead{margin-top:18px;}
+
+/* ============================ HERO ============================ */
+.hero{position:relative;min-height:clamp(560px,86vh,800px);display:flex;align-items:center;
+  padding-top:clamp(44px,7vw,64px);padding-bottom:clamp(48px,7vw,72px);}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:clamp(30px,5vw,52px);align-items:center;width:100%;}
+.hero-copy{max-width:640px;}
+.hero h1{font-size:clamp(2.05rem,7.2vw,3.6rem);letter-spacing:-.038em;line-height:1.06;
+  max-width:18ch;margin-top:18px;}
+.hero .lead{margin-top:20px;max-width:52ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px;}
+.chip{margin-top:28px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:9px 16px;
+  padding:13px 20px;border-radius:16px;background:var(--glass);border:1px solid var(--line);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  box-shadow:0 14px 40px rgba(3,11,20,.5);font-size:.9rem;color:var(--sail-dim);}
+.chip .stars{color:var(--gold);letter-spacing:.16em;font-size:.9rem;}
+.chip b{color:var(--sail);font-weight:700;}
+.chip .sep{width:1px;height:15px;background:var(--line-soft);display:none;}
+@media(min-width:420px){.chip .sep{display:block;}}
+
+.hero-media{position:relative;}
+.frame{position:relative;border-radius:var(--r-lg);overflow:hidden;
+  border:1px solid rgba(228,181,75,.3);
+  box-shadow:0 30px 80px rgba(3,11,20,.72),0 0 0 1px rgba(255,255,255,.04) inset;}
+.frame img{width:100%;}
+.frame::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(3,11,20,0) 40%,rgba(3,11,20,.55));}
+.hero-media .frame img{animation:kb 26s var(--ease) infinite alternate;}
+@keyframes kb{from{transform:scale(1);}to{transform:scale(1.07);}}
+.frame-tag{position:absolute;left:16px;bottom:14px;z-index:2;font-size:.8rem;color:var(--sail-dim);
+  background:rgba(3,11,20,.6);border:1px solid var(--line-soft);border-radius:999px;padding:6px 14px;
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:1.12fr .88fr;gap:clamp(32px,3.6vw,52px);}
+}
+
+/* ============================ TICKER ============================ */
+.ticker{overflow:hidden;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+  background:rgba(8,24,39,.5);padding-top:13px;padding-bottom:13px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);}
+.ticker ul{display:flex;width:max-content;animation:slide 42s linear infinite;}
+.ticker li{display:flex;align-items:center;gap:20px;padding-right:20px;white-space:nowrap;
+  font-size:.82rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sail-faint);}
+.ticker li::after{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--gold);opacity:.75;}
+@keyframes slide{from{transform:translate3d(0,0,0);}to{transform:translate3d(-50%,0,0);}}
+
+/* ============================ MARINE FEATURE ============================ */
+.marine-grid{display:grid;grid-template-columns:1fr;gap:clamp(28px,4vw,54px);align-items:center;}
+@media(min-width:900px){.marine-grid{grid-template-columns:.95fr 1.05fr;}}
+.marine-list{margin-top:26px;display:grid;gap:12px;}
+.marine-list li{display:flex;gap:13px;align-items:flex-start;
+  padding:14px 16px;border-radius:var(--r-md);background:var(--glass);border:1px solid var(--line-soft);
+  transition:border-color .3s var(--ease),transform .3s var(--ease);}
+.marine-list li:hover{border-color:rgba(228,181,75,.34);transform:translateX(3px);}
+.dia{width:11px;height:11px;flex:0 0 auto;margin-top:7px;transform:rotate(45deg);
+  background:linear-gradient(135deg,var(--gold-hi),var(--gold-mid));
+  box-shadow:0 0 14px rgba(228,181,75,.5);}
+.marine-list b{display:block;color:var(--sail);font-weight:700;font-size:1rem;letter-spacing:-.012em;}
+.marine-list span{display:block;color:var(--sail-faint);font-size:.92rem;line-height:1.6;margin-top:2px;}
+
+/* ============================ SERVICES ============================ */
+.svc-grid{margin-top:clamp(34px,5vw,54px);display:grid;grid-template-columns:1fr;gap:16px;}
+@media(min-width:640px){.svc-grid{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1000px){.svc-grid{grid-template-columns:repeat(3,1fr);}}
+.svc{position:relative;padding:26px 24px 28px;border-radius:var(--r-lg);
+  background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.025));
+  border:1px solid var(--line-soft);overflow:hidden;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  transition:transform .34s var(--ease),border-color .34s var(--ease),box-shadow .34s var(--ease);}
+.svc::before{content:"";position:absolute;inset:0;opacity:.32;pointer-events:none;
+  background-image:
+    repeating-linear-gradient(45deg,transparent 0 22px,rgba(228,181,75,.1) 22px 23px),
+    repeating-linear-gradient(-45deg,transparent 0 22px,rgba(228,181,75,.1) 22px 23px);
+  -webkit-mask-image:radial-gradient(120% 90% at 100% 0%,#000,transparent 62%);
+  mask-image:radial-gradient(120% 90% at 100% 0%,#000,transparent 62%);}
+.svc:hover{transform:translateY(-5px);border-color:rgba(228,181,75,.36);
+  box-shadow:0 22px 52px rgba(3,11,20,.6),0 0 34px rgba(228,181,75,.09);}
+.svc-ic{position:relative;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,rgba(228,181,75,.24),rgba(46,147,168,.16));
+  border:1px solid rgba(228,181,75,.3);}
+.svc-ic svg{width:22px;height:22px;stroke:var(--gold-hi);fill:none;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round;}
+.svc h3{position:relative;margin-top:18px;font-size:1.14rem;letter-spacing:-.022em;}
+.svc p{position:relative;margin-top:9px;color:var(--sail-faint);font-size:.95rem;line-height:1.68;}
+
+/* ============================ CRAFT ============================ */
+.craft-grid{display:grid;grid-template-columns:1fr;gap:clamp(28px,4vw,54px);align-items:center;}
+@media(min-width:900px){.craft-grid{grid-template-columns:1.05fr .95fr;}}
+.craft-stats{margin-top:30px;display:grid;grid-template-columns:1fr;gap:14px;}
+@media(min-width:520px){.craft-stats{grid-template-columns:repeat(2,1fr);}}
+.stat{padding:20px 20px 22px;border-radius:var(--r-md);background:var(--glass);
+  border:1px solid var(--line-soft);}
+.stat b{display:block;font-family:'Rock Salt',cursive;font-weight:400;font-size:1.16rem;line-height:1.5;
+  color:var(--gold-hi);letter-spacing:0;}
+.stat span{display:block;margin-top:9px;color:var(--sail-faint);font-size:.93rem;line-height:1.64;}
+
+/* photo pair */
+.photo-pair{display:grid;grid-template-columns:1fr;gap:16px;}
+@media(min-width:560px){.photo-pair{grid-template-columns:repeat(2,1fr);}}
+.photo-pair .frame img{aspect-ratio:4/5;object-fit:cover;transition:transform .7s var(--ease);}
+.photo-pair .frame:hover img{transform:scale(1.05);}
+@media(min-width:560px){.photo-pair .frame:nth-child(2){margin-top:34px;}}
+
+/* ============================ GALLERY ============================ */
+.gal{margin-top:clamp(34px,5vw,52px);display:grid;grid-template-columns:1fr;gap:16px;}
+@media(min-width:640px){.gal{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1000px){.gal{grid-template-columns:repeat(3,1fr);}}
+.gal .frame img{aspect-ratio:4/3;object-fit:cover;transition:transform .7s var(--ease);}
+.gal .frame:hover img{transform:scale(1.06);}
+
+/* ============================ REVIEWS ============================ */
+.rev-agg{margin-top:20px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 14px;
+  color:var(--sail-dim);font-size:.95rem;}
+.rev-agg .stars{color:var(--gold);letter-spacing:.16em;}
+.rev-agg b{color:var(--sail);font-weight:700;}
+.rev-grid{margin-top:clamp(34px,5vw,52px);display:grid;grid-template-columns:1fr;gap:18px;}
+@media(min-width:860px){.rev-grid{grid-template-columns:repeat(2,1fr);}}
+.rev{position:relative;padding:26px 25px 24px;border-radius:var(--r-lg);
+  background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.025));
+  border:1px solid var(--line-soft);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  transition:transform .34s var(--ease),border-color .34s var(--ease),box-shadow .34s var(--ease);}
+.rev:hover{transform:translateY(-4px);border-color:rgba(228,181,75,.32);
+  box-shadow:0 22px 52px rgba(3,11,20,.58);}
+.rev .stars{color:var(--gold);letter-spacing:.2em;font-size:.9rem;}
+.rev blockquote{margin:14px 0 0;color:var(--sail);font-size:1rem;line-height:1.74;}
+.rev figcaption{margin-top:16px;padding-top:14px;border-top:1px solid var(--line-soft);
+  display:flex;align-items:center;gap:11px;}
+.rev-av{width:34px;height:34px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;color:#1B1405;
+  background:linear-gradient(140deg,var(--gold-hi),var(--gold-mid));}
+.rev-nm{font-weight:700;font-size:.95rem;letter-spacing:-.012em;}
+.rev-src{display:block;color:var(--sail-faint);font-size:.79rem;font-weight:500;letter-spacing:.02em;}
+
+/* ============================ VISIT ============================ */
+.visit-grid{display:grid;grid-template-columns:1fr;gap:clamp(26px,4vw,44px);}
+@media(min-width:900px){.visit-grid{grid-template-columns:1.02fr .98fr;align-items:start;}}
+.info{display:grid;gap:14px;margin-top:26px;}
+.info-row{display:flex;gap:14px;align-items:flex-start;padding:17px 18px;border-radius:var(--r-md);
+  background:var(--glass);border:1px solid var(--line-soft);}
+.info-row svg{width:20px;height:20px;flex:0 0 auto;margin-top:3px;stroke:var(--gold);fill:none;
+  stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+.info-row .k{font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sail-faint);}
+.info-row .v{margin-top:2px;color:var(--sail);font-weight:600;letter-spacing:-.012em;}
+.info-row .v a{display:inline-flex;align-items:center;min-height:46px;}
+.info-row .v a:hover{color:var(--gold-hi);}
+.hours{margin-top:26px;padding:22px 22px 24px;border-radius:var(--r-lg);
+  background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
+  border:1px solid var(--line-soft);}
+.hours h3{font-size:1.06rem;letter-spacing:-.02em;}
+.hours dl{margin:16px 0 0;display:grid;gap:9px;}
+.hours .hrow{display:flex;justify-content:space-between;gap:16px;align-items:baseline;
+  font-size:.95rem;padding-bottom:9px;border-bottom:1px dashed var(--line-soft);}
+.hours .hrow:last-child{border-bottom:0;padding-bottom:0;}
+.hours dt{color:var(--sail-dim);}
+.hours dd{margin:0;color:var(--sail);font-weight:600;}
+.hours .closed{color:var(--sail-faint);font-weight:500;}
+
+/* ============================ CTA BAND ============================ */
+.band{position:relative;overflow:hidden;border-radius:clamp(20px,3vw,30px);
+  padding:clamp(38px,6vw,68px) clamp(24px,5vw,58px);
+  background:linear-gradient(150deg,rgba(26,67,104,.7),rgba(8,24,39,.9));
+  border:1px solid rgba(228,181,75,.28);
+  box-shadow:0 30px 80px rgba(3,11,20,.62);text-align:center;}
+.band::before{content:"";position:absolute;inset:0;opacity:.4;pointer-events:none;
+  background-image:
+    repeating-linear-gradient(45deg,transparent 0 30px,rgba(228,181,75,.12) 30px 31px),
+    repeating-linear-gradient(-45deg,transparent 0 30px,rgba(228,181,75,.12) 30px 31px);
+  -webkit-mask-image:radial-gradient(90% 120% at 50% 0%,#000,transparent 70%);
+  mask-image:radial-gradient(90% 120% at 50% 0%,#000,transparent 70%);}
+.band>*{position:relative;}
+.band h2{font-size:clamp(1.72rem,4.2vw,2.8rem);}
+.band .lead{margin-left:auto;margin-right:auto;margin-top:16px;}
+.band .hero-cta{justify-content:center;}
+.band .fine{margin-top:20px;color:var(--sail-faint);font-size:.88rem;}
+
+/* ============================ FOOTER ============================ */
+.ftr{border-top:1px solid var(--line-soft);background:rgba(3,11,20,.7);
+  padding-top:clamp(44px,6vw,64px);padding-bottom:34px;margin-top:clamp(56px,8vw,96px);}
+.ftr-grid{display:grid;grid-template-columns:1fr;gap:28px;}
+@media(min-width:760px){.ftr-grid{grid-template-columns:1.25fr .75fr .9fr;}}
+.ftr h4{font-size:.76rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sail-faint);}
+.ftr .fl{margin-top:10px;display:grid;gap:2px;color:var(--sail-dim);font-size:.95rem;}
+.ftr .fl a,.ftr .fl span{display:flex;align-items:center;min-height:44px;line-height:1.4;}
+.ftr .fl a:hover{color:var(--gold-hi);}
+.ftr-brand .b-hand{font-family:'Rock Salt',cursive;font-size:1.16rem;color:var(--gold-hi);line-height:1.35;}
+.ftr-brand .b-word{margin-top:5px;font-size:.66rem;font-weight:700;letter-spacing:.3em;
+  text-transform:uppercase;color:var(--sail-faint);}
+.ftr-brand p{margin-top:14px;color:var(--sail-faint);font-size:.93rem;line-height:1.68;max-width:38ch;}
+.ftr-btm{margin-top:34px;padding-top:22px;border-top:1px solid var(--line-soft);
+  display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;
+  color:var(--sail-faint);font-size:.86rem;}
+.ftr-btm a{color:var(--sail-dim);}
+.ftr-btm a:hover{color:var(--gold-hi);}
+
+/* ============================ REVEALS (JS-gated, JS-off safe) ============================ */
+.js .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease);}
+.js .reveal.in{opacity:1;transform:none;filter:none;}
+.js .d1{transition-delay:.1s;}
+.js .d2{transition-delay:.2s;}
+.js .d3{transition-delay:.3s;}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .js .reveal{opacity:1;transform:none;filter:none;transition:none;}
+  .aurora b,.ticker ul,.hero-media .frame img,.btn-gold::after{animation:none!important;transition:none!important;}
+}
+@media(max-width:700px){
+  .aurora .b2{display:none;}
+  .aurora b{filter:blur(64px);}
+}
+</style>
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"><b class="b1"></b><b class="b2"></b><b class="b3"></b></div>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="page">
+
+<!-- ============================ HEADER ============================ -->
+<header class="hdr">
+  <div class="shell hdr-in">
+    <a class="brand" href="#top" aria-label="Bizzy B's Upholstery — home">
+      <span class="b-hand hand">Bizzy B&rsquo;s</span>
+      <span class="b-word">Upholstery</span>
+    </a>
+    <nav class="hdr-nav" aria-label="Primary">
+      <a href="#marine">Marine</a>
+      <a href="#services">Services</a>
+      <a href="#craft">Craft</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="hdr-cta" href="tel:+17738959450" aria-label="Call Bizzy B's Upholstery at (773) 895-9450">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="lbl">(773) 895-9450</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero shell">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow hand reveal">Pinellas Park, Florida</span>
+        <h1 class="reveal d1">Marine upholstery <span class="gfill">built to last</span>.</h1>
+        <p class="lead reveal d2">Boat seats, bimini tops, cushions and furniture &mdash; rebuilt in our Park Blvd shop, with the stitch pattern matched to the original. Auto, RV, airplane, commercial and residential work too.</p>
+        <div class="hero-cta reveal d3">
+          <a class="btn btn-gold" href="tel:+17738959450">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (773) 895-9450
+          </a>
+          <a class="btn btn-ghost" href="sms:+17738959450">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Text a photo of the job
+          </a>
+        </div>
+        <div class="chip reveal d3">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span><b>4.7</b> from <b>85</b> Google reviews</span>
+          <span class="sep" aria-hidden="true"></span>
+          <span>Family-owned shop on Park Blvd</span>
+        </div>
+      </div>
+      <div class="hero-media reveal d2">
+        <figure class="frame" style="margin:0">
+          <img src="images/marine-bimini-top.jpg" width="958" height="580" alt="A navy bimini top fitted over an open boat cockpit, with a small Bizzy B's Upholstery sign clipped to the frame." fetchpriority="high">
+          <figcaption class="frame-tag">Bimini top &amp; cockpit cushions</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ TICKER ============================ -->
+  <div class="ticker" aria-hidden="true">
+    <ul>
+      <li>Boat seats</li><li>Bimini tops</li><li>Pontoon seating</li><li>Boat covers</li><li>Diamond stitch</li><li>Auto &amp; RV</li><li>Airplane</li><li>Commercial booths</li><li>Residential furniture</li><li>Marine carpet</li>
+      <li>Boat seats</li><li>Bimini tops</li><li>Pontoon seating</li><li>Boat covers</li><li>Diamond stitch</li><li>Auto &amp; RV</li><li>Airplane</li><li>Commercial booths</li><li>Residential furniture</li><li>Marine carpet</li>
+    </ul>
+  </div>
+
+  <!-- ============================ MARINE ============================ -->
+  <section class="sect" id="marine">
+    <div class="shell">
+      <div class="marine-grid">
+        <div class="photo-pair reveal">
+          <figure class="frame" style="margin:0">
+            <img src="images/boat-helm-chair.jpg" width="679" height="700" alt="A cream marine helm chair freshly upholstered, sitting on the shop floor with its lap belt across the seat.">
+          </figure>
+          <figure class="frame" style="margin:0">
+            <img src="images/boat-cockpit-seating.jpg" width="900" height="1200" alt="Wrap-around bolsters and bench seating in a boat cockpit tied up at a dock.">
+          </figure>
+        </div>
+        <div class="sect-head reveal d1">
+          <span class="eyebrow hand">The boat lane</span>
+          <h2 class="h2">Most upholsterers <span class="gfill">don&rsquo;t do boats</span>.</h2>
+          <p class="lead">Marine work is its own trade. Salt, sun and standing water eat ordinary foam and thread, and every seat on the water is a curve fitted to a hull that no two builders made the same. That is the work this shop is known for.</p>
+          <ul class="marine-list">
+            <li><span class="dia" aria-hidden="true"></span><div><b>Boat &amp; pontoon seating</b><span>Helm chairs, bench seats, bolsters, sun pads and lounge cushions rebuilt from the frame out.</span></div></li>
+            <li><span class="dia" aria-hidden="true"></span><div><b>Bimini tops &amp; boat covers</b><span>Custom canvas cut and sewn to your frame, plus re-upholstery and marine carpet.</span></div></li>
+            <li><span class="dia" aria-hidden="true"></span><div><b>Pattern matching</b><span>Diamond stitch and factory patterns recreated so a repaired section reads as original.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="shell"><div class="stitchrule" aria-hidden="true"></div></div>
+
+  <!-- ============================ SERVICES ============================ -->
+  <section class="sect sect-tint" id="services">
+    <div class="shell">
+      <div class="sect-head reveal">
+        <span class="eyebrow hand">What we cover</span>
+        <h2 class="h2">Six kinds of seat, <span class="gfill">one shop</span>.</h2>
+        <p class="lead">If it has foam and a cover on it, it comes through the door on Park Blvd. Bring the piece in, or send a photo and we will tell you what it takes.</p>
+      </div>
+      <div class="svc-grid">
+
+        <article class="svc reveal">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17s2.5 2 5 2 5-2 5-2 2.5 2 5 2 5-2 5-2"/><path d="M4 14V7a1 1 0 0 1 1-1h11l4 8"/><path d="M9 6V3h4v3"/></svg></span>
+          <h3>Boat &amp; marine</h3>
+          <p>Seats, cushions, bolsters, sun pads, bimini tops, custom covers and marine carpet &mdash; the lane the shop is best known for.</p>
+        </article>
+
+        <article class="svc reveal d1">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/></svg></span>
+          <h3>Auto interiors</h3>
+          <p>Bench and bucket seats, door panels and headliners &mdash; including diamond-stitch patterns built to match what was there.</p>
+        </article>
+
+        <article class="svc reveal d2">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M18 10h2.5L22 13v4h-4"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg></span>
+          <h3>RV &amp; camper</h3>
+          <p>Dinette cushions, sofa beds, captain&rsquo;s chairs and bunk pads refoamed and recovered for life on the road.</p>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12.5 22 5l-4 8 4 8-20-7.5z"/><path d="M2 12.5h9"/></svg></span>
+          <h3>Airplane interiors</h3>
+          <p>Cabin seating and trim work for small aircraft, cut and sewn to the same standard as everything else in the shop.</p>
+        </article>
+
+        <article class="svc reveal d1">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V8a2 2 0 0 1 2-2h4v14"/><path d="M15 20V6h4a2 2 0 0 1 2 2v12"/><path d="M9 13h6"/><path d="M2 20h20"/></svg></span>
+          <h3>Commercial &amp; booths</h3>
+          <p>Custom booth manufacturing and bench design, plus re-covers for restaurants, hotels and medical waiting rooms.</p>
+        </article>
+
+        <article class="svc reveal d2">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 12a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5H2z"/><path d="M5 17v2"/><path d="M19 17v2"/></svg></span>
+          <h3>Residential furniture</h3>
+          <p>Sofas, sofa beds, sectionals, ottomans, benches, dining chairs, daybed covers and custom cushions.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CRAFT ============================ -->
+  <section class="sect" id="craft">
+    <div class="shell">
+      <div class="craft-grid">
+        <div class="sect-head reveal">
+          <span class="eyebrow hand">The stitch</span>
+          <h2 class="h2">Matched to the pattern <span class="gfill">that was there</span>.</h2>
+          <p class="lead">Anyone can staple a new cover over old foam. The harder job is making a repair disappear &mdash; the same diamond spacing, the same seam lines, the same square corner you pictured before you dropped it off. That is the part customers keep writing about.</p>
+          <div class="craft-stats">
+            <div class="stat"><b>Diamond stitch</b><span>Patterns recreated to match precisely, so new panels sit next to old ones without announcing themselves.</span></div>
+            <div class="stat"><b>Built for the sun</b><span>Marine-grade materials chosen for Florida weather &mdash; the work is meant to still look right seasons later.</span></div>
+            <div class="stat"><b>Quick turnarounds</b><span>Small jobs regularly go out in days, not weeks, once the material is in the shop.</span></div>
+            <div class="stat"><b>Fabric help</b><span>A family-run counter &mdash; bring the room or the boat in mind and pick the material with someone who does this daily.</span></div>
+          </div>
+        </div>
+        <div class="reveal d1">
+          <figure class="frame" style="margin:0">
+            <img src="images/diamond-stitch-bench.jpg" width="908" height="631" alt="A black vinyl bench seat with diamond-stitched back and base panels, finished on the shop floor.">
+            <figcaption class="frame-tag">Diamond-stitched bench seat</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="gal">
+        <figure class="frame reveal" style="margin:0">
+          <img src="images/sectional-restored.jpg" width="1400" height="1400" alt="A curved mid-century sectional re-covered in cream vinyl with tufted tan velvet cushions.">
+        </figure>
+        <figure class="frame reveal d1" style="margin:0">
+          <img src="images/sofa-reupholstered.jpg" width="1400" height="1050" alt="A cream sofa with fresh piped upholstery and a matching accent pillow.">
+        </figure>
+        <figure class="frame reveal d2" style="margin:0">
+          <img src="images/shop-floor.jpg" width="960" height="720" alt="The Bizzy B's shop floor with car seats stripped down and panels laid out on the cutting table.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ REVIEWS ============================ -->
+  <section class="sect sect-tint" id="reviews">
+    <div class="shell">
+      <div class="sect-head reveal">
+        <span class="eyebrow hand">In their words</span>
+        <h2 class="h2">What Tampa Bay <span class="gfill">says about the work</span>.</h2>
+        <p class="rev-agg"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span>Rated <b>4.7</b> from <b>85</b> Google reviews</span></p>
+      </div>
+
+      <div class="rev-grid">
+
+        <figure class="rev reveal">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>My son and I restored our 20 year old pontoon a couple years ago.  Bizzy B restored the upholstery for the project.  He was quick and reasonably priced.  As you can see, the seating still looks great after  Florida sun and two hurricanes.  Thanks.</blockquote>
+          <figcaption><span class="rev-av" aria-hidden="true">R</span><span><span class="rev-nm">Richard B.</span><span class="rev-src">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="rev reveal d1">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>Bizzy did the most amazing job on our boat seats and at a super reasonable price too! He even recreated the diamond stitching to match precisely. Not waiting for weeks either, he turned it round in a couple of days. Cannot say enough good things here, don&rsquo;t bother going anywhere else.</blockquote>
+          <figcaption><span class="rev-av" aria-hidden="true">M</span><span><span class="rev-nm">Mike</span><span class="rev-src">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="rev reveal">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>Called around to a few places to have 4 seat cushions reupholstered, price quotes ranged from $440 to $1650. Best price was Bizzy B Upholstery in Pinellas Park, their price was best with a 1 or 2 week turn around, we went with Bizzy B, they got the material in sooner than expected and completed our cushions right away, with only a 2 day turn around! Cushions came out great too! We could not be happier and recommend Bizzy B without any reservations!</blockquote>
+          <figcaption><span class="rev-av" aria-hidden="true">C</span><span><span class="rev-nm">Clifford H.</span><span class="rev-src">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="rev reveal d1">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>Incredible work. A true craftsman. I was beyond happy with the results for a daybed cover I wanted. I had purchased a piece of square edge foam and wanted a really neat square corner so it looked like a couch and not a &quot;mattress&quot;. He did this exactly how I pictured it. He is very reasonably priced and a true pro.</blockquote>
+          <figcaption><span class="rev-av" aria-hidden="true">B</span><span><span class="rev-nm">Brooke F.</span><span class="rev-src">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="rev reveal">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>I want to give a huge shout-out to Bizzy B&rsquo;s Upholstery for their outstanding service! While searching for new furniture, I was fortunate to discover this gem of a family-owned business. The craftsmanship is truly exceptional, and I couldn&rsquo;t be happier with the results. Not only does he do great work, but his wife was incredibly personable and went above and beyond to help me choose the perfect fabric. I live in Wesley Chapel and they were able to pick up and deliver. Highly recommend!</blockquote>
+          <figcaption><span class="rev-av" aria-hidden="true">M</span><span><span class="rev-nm">MMcDonald</span><span class="rev-src">Google review</span></span></figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ VISIT ============================ -->
+  <section class="sect" id="visit">
+    <div class="shell">
+      <div class="visit-grid">
+        <div>
+          <div class="sect-head reveal">
+            <span class="eyebrow hand">Find the shop</span>
+            <h2 class="h2">6226 Park Blvd, <span class="gfill">Pinellas Park</span>.</h2>
+            <p class="lead">Right on Park Blvd, minutes from St. Pete, Largo and Seminole &mdash; and worth the drive from further out; customers come in from as far as Wesley Chapel. Call before you load the boat and we will tell you what to bring.</p>
+          </div>
+          <div class="info reveal d1">
+            <div class="info-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><div class="k">Shop</div><div class="v"><a href="https://maps.google.com/?cid=8057289029047829679" target="_blank" rel="noopener">6226 Park Blvd, Pinellas Park, FL 33781</a></div></div>
+            </div>
+            <div class="info-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div><div class="k">Phone</div><div class="v"><a href="tel:+17738959450">(773) 895-9450</a></div></div>
+            </div>
+            <div class="info-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <div><div class="k">Quotes</div><div class="v"><a href="sms:+17738959450">Text a photo of the piece</a></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hours reveal d1">
+          <h3>Shop hours</h3>
+          <dl>
+            <div class="hrow"><dt>Monday</dt><dd>9:00 AM &ndash; 5:00 PM</dd></div>
+            <div class="hrow"><dt>Tuesday</dt><dd>9:00 AM &ndash; 5:00 PM</dd></div>
+            <div class="hrow"><dt>Wednesday</dt><dd>9:00 AM &ndash; 5:00 PM</dd></div>
+            <div class="hrow"><dt>Thursday</dt><dd>9:00 AM &ndash; 5:00 PM</dd></div>
+            <div class="hrow"><dt>Friday</dt><dd>9:00 AM &ndash; 5:00 PM</dd></div>
+            <div class="hrow"><dt>Saturday</dt><dd class="closed">Closed</dd></div>
+            <div class="hrow"><dt>Sunday</dt><dd class="closed">Closed</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CTA BAND ============================ -->
+  <section class="sect" style="padding-top:0">
+    <div class="shell">
+      <div class="band reveal">
+        <span class="eyebrow hand" style="justify-content:center">Ready when you are</span>
+        <h2 style="margin-top:16px">Send a photo. Get an answer.</h2>
+        <p class="lead">Snap the seat, the cushion or the whole cockpit and text it over &mdash; it is the fastest way to find out what your job takes. Or call the shop and talk it through.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="tel:+17738959450">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (773) 895-9450
+          </a>
+          <a class="btn btn-ghost" href="sms:+17738959450">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Text a photo of the job
+          </a>
+        </div>
+        <p class="fine">Monday to Friday, 9:00 AM &ndash; 5:00 PM &middot; 6226 Park Blvd, Pinellas Park</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="ftr">
+  <div class="shell">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <div class="b-hand hand">Bizzy B&rsquo;s</div>
+        <div class="b-word">Upholstery</div>
+        <p>A family-owned upholstery shop on Park Blvd in Pinellas Park, working on boats, cars, RVs, aircraft, commercial seating and furniture.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <div class="fl">
+          <a href="#marine">Marine &amp; boat</a>
+          <a href="#services">Auto &amp; RV</a>
+          <a href="#services">Commercial &amp; booths</a>
+          <a href="#services">Residential furniture</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="fl">
+          <a href="tel:+17738959450">(773) 895-9450</a>
+          <a href="sms:+17738959450">Text a photo</a>
+          <a href="https://maps.google.com/?cid=8057289029047829679" target="_blank" rel="noopener">6226 Park Blvd, Pinellas Park, FL 33781</a>
+          <span>Mon&ndash;Fri 9:00 AM &ndash; 5:00 PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; <span id="yr">2026</span> Bizzy B&rsquo;s Upholstery. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+</div><!-- /.page -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "additionalType": "https://schema.org/ProfessionalService",
+  "name": "Bizzy B's Upholstery",
+  "description": "Marine, auto, RV, airplane, commercial and residential upholstery shop in Pinellas Park, Florida. Boat seats, bimini tops, custom covers, cushions and furniture reupholstery.",
+  "url": "https://wilsoninnovations.net/bizzy-bs-upholstery/",
+  "image": "https://wilsoninnovations.net/bizzy-bs-upholstery/images/og-cover.jpg",
+  "telephone": "+1-773-895-9450",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6226 Park Blvd",
+    "addressLocality": "Pinellas Park",
+    "addressRegion": "FL",
+    "postalCode": "33781",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 27.8389374, "longitude": -82.720501 },
+  "hasMap": "https://maps.google.com/?cid=8057289029047829679",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "09:00",
+    "closes": "17:00"
+  }],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "85",
+    "bestRating": "5"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Pinellas Park" },
+    { "@type": "City", "name": "St. Petersburg" },
+    { "@type": "City", "name": "Largo" },
+    { "@type": "City", "name": "Seminole" },
+    { "@type": "AdministrativeArea", "name": "Tampa Bay" }
+  ],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marine upholstery, boat seats and bimini tops" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auto interior upholstery" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "RV and camper upholstery" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Airplane interior upholstery" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial seating and custom booth manufacturing" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Residential furniture reupholstery" } }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var d=document;
+  d.getElementById('yr').textContent=new Date().getFullYear();
+
+  var els=[].slice.call(d.querySelectorAll('.reveal'));
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){el.classList.add('in');});
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:0,rootMargin:'0px 0px 12% 0px'});
+  els.forEach(function(el){io.observe(el);});
+
+  // momentum-scroll safety sweep
+  function sweep(){
+    var vh=window.innerHeight||d.documentElement.clientHeight;
+    els.forEach(function(el){
+      if(el.classList.contains('in'))return;
+      var r=el.getBoundingClientRect();
+      if(r.top<vh*1.08&&r.bottom>0){el.classList.add('in');io.unobserve(el);}
+    });
+  }
+  window.addEventListener('load',sweep);
+  window.addEventListener('scroll',function(){clearTimeout(window.__sw);window.__sw=setTimeout(sweep,140);},{passive:true});
+  setTimeout(sweep,600);
+})();
+</script>
+
+</body>
+</html>
